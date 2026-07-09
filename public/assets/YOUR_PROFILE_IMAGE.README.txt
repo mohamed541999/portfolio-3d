@@ -1,0 +1,4 @@
+Placeholder — the original author's photo was removed for privacy.
+This file (me.jpg) was not referenced anywhere in the code, so nothing
+to rewire — just drop your own photo in public/assets/ if/when a
+component needs one.
